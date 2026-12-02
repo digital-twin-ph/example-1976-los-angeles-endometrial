@@ -1,0 +1,14 @@
+variable,label,description,source
+set,Matched set,"The case-control set: one case and one control, matched by date of birth (within one year), marital status and residence. 63 sets",Epi package documentation
+d,Case or control,"1 a case of endometrial cancer, 0 a control",Epi package documentation
+gall,Gall bladder disease,"No, Yes",Epi package documentation
+hyp,Hypertension,"No, Yes",Epi package documentation
+ob,Obesity,"No, Yes; empty where unknown (Breslow and Day print UNK)",Epi package documentation; Breslow and Day Appendix III
+est,Oestrogen use (any),"No, Yes: any oestrogen use. The package gives no description; Breslow and Day head the column ESTROGEN (ANY) USE",Breslow and Day Appendix III
+dur,Duration of conjugated oestrogen use,"0 none; 1 1-11 months; 2 12-47 months; 3 48-95 months; 4 96 months or more. Empty where unknown",Epi package documentation (name and levels); Breslow and Day Chapter 5 table (the months of each level)
+non,Use of non-oestrogen drugs,"No, Yes",Epi package documentation
+duration,Months of oestrogen therapy,"Months; 96 stands for 96 or more, printed 96+ by Breslow and Day. Empty where unknown",Epi package documentation; Breslow and Day Appendix III
+age,Age,"Years",Epi package documentation (a numeric vector)
+cest,Conjugated oestrogen dose,"0 none; 1 0.1-0.299 mg a day; 2 0.3-0.625 mg a day; 3 0.626 mg a day or more. Empty where unknown",Epi package documentation (name and levels); Breslow and Day Chapter 5 table (the amounts)
+agegrp,Age group,"55-59, 60-64, 65-69, 70-74, 75-79, 80-84",Epi package documentation
+age3,Age in three groups,"<64, 65-74, 75+",Epi package documentation

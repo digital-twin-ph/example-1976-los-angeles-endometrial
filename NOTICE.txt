@@ -1,0 +1,26 @@
+Endometrial cancer, Los Angeles: one case, one control
+======================================================
+
+Source:   The R package Epi (Carstensen, Plummer, Laara, Hills), version 2.66,
+          dataset bdendo11, from CRAN:
+          https://cloud.r-project.org/src/contrib/Epi_2.66.tar.gz (retrieved
+          2026-12-02, 3,490,615 bytes, sha256
+          ba837ea590a5ead839966d10bb4114994a18d22d4b873d180f4c3c8deaf45c21),
+          file Epi/data/bdendo11.rda (1,773 bytes, sha256
+          4b766b6c21080df186f4b7320fdeb7dc37424890ce3cfaac32c6e8fee6314239),
+          kept as source/bdendo11.rda.
+
+Published: Breslow NE, Day NE. Statistical Methods in Cancer Research,
+          Volume I. IARC Scientific Publications No. 32, 1980, Appendix III,
+          from the Los Angeles retirement community study (Mack and others,
+          New England Journal of Medicine 1976;294:1262-1267).
+
+Terms:    GPL-2, the licence under which the Epi package distributes these
+          data (licenses/GPL-2.txt). It covers data/bdendo11.csv and
+          source/bdendo11.rda. The LICENSE file (CC0) covers this repository's
+          own files -- scripts/convert.R, the data dictionary and the
+          documentation -- and NOT the data.
+
+Changed:  Nothing in the values. scripts/convert.R reads the .rda with R and
+          writes data/bdendo11.csv (126 rows, 13 columns). Factors are written
+          as their labels; a missing value as an empty cell.

@@ -1,0 +1,38 @@
+{
+  "schema": "fieldwork/example-provenance/1",
+  "retrieved": "2026-12-02",
+  "title": "Endometrial cancer, Los Angeles: one case, one control",
+  "source": {
+    "package": "Epi",
+    "version": "2.66",
+    "dataset": "bdendo11",
+    "page": "https://cran.r-project.org/package=Epi",
+    "archive": "https://cloud.r-project.org/src/contrib/Epi_2.66.tar.gz",
+    "archiveBytes": 3490615,
+    "archiveSha256": "ba837ea590a5ead839966d10bb4114994a18d22d4b873d180f4c3c8deaf45c21",
+    "file": "Epi/data/bdendo11.rda",
+    "bytes": 1773,
+    "sha256": "4b766b6c21080df186f4b7320fdeb7dc37424890ce3cfaac32c6e8fee6314239",
+    "sameAs": "Identical, as an R object, to bdendo11 in Epi 2.63 as installed from CRAN's macOS binaries on 2026-12-02"
+  },
+  "publishedIn": "Breslow NE, Day NE. Statistical Methods in Cancer Research, Volume I: The Analysis of Case-Control Studies. IARC Scientific Publications No. 32. Lyon: IARC, 1980. Appendix III. Free from https://publications.iarc.who.int/Book-And-Report-Series/Iarc-Scientific-Publications/Statistical-Methods-In-Cancer-Research-Volume-I-The-Analysis-Of-Case-Control-Studies-1980",
+  "study": "Mack TM, Pike MC, Henderson BE, Pfeffer RI, Gerkins VR, Arthur M, Brown SE. Estrogens and endometrial cancer in a retirement community. New England Journal of Medicine 1976;294:1262-1267. doi:10.1056/NEJM197606032942304. Closed.",
+  "licence": "GPL-2, the Epi package's licence, under which it distributes the data. Share-alike: kept apart from data under other licences.",
+  "transcription": {
+    "script": "scripts/convert.R",
+    "runtime": "R (Rscript --vanilla)",
+    "files": {
+      "data/bdendo11.csv": {
+        "rows": 126,
+        "columns": 13,
+        "sha256": "ea93f34a9a095a884c400d4da8b461ecbb52b73bc34a7b76be27f472cdb067e7",
+        "missing": {"ob": 19, "dur": 7, "duration": 7, "cest": 4}
+      }
+    }
+  },
+  "dictionary": "data/bdendo11_dictionary.csv: the package's descriptions, and Breslow and Day's for est, the levels of dur and cest, and the 96+ of duration, each with its source",
+  "limits": [
+    "The 1:1 subset of the 1:4 study (Epi's bdendo, 315 rows); which control of each set was kept is the package's choice.",
+    "Matching by date of birth, marital status and residence, as the package states."
+  ]
+}
